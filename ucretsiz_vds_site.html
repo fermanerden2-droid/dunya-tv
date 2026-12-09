@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>Ücretsiz VDS — Ücretsiz Sunucu Başvurusu</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--line:#1d3550;--text:#edf5ff;--muted:#9bb0c8;--blue:#36a3ff;--cyan:#51e0e0;--green:#4ade80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#123b62 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#07111fe8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.3px}.logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#635bff);display:grid;place-items:center;box-shadow:0 8px 24px #258eff44}.logo svg{width:23px}
+.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.navbtn,.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;background:linear-gradient(110deg,var(--blue),#5c75ff);color:white;box-shadow:0 8px 25px #258eff2c}.btn.secondary{background:#122941;border:1px solid var(--line);box-shadow:none}.hero{padding:82px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #2d6688;border-radius:30px;color:#8bd5ff;background:#0d2b43;font-size:13px;font-weight:700}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-2.6px;margin:22px 0}.grad{background:linear-gradient(90deg,#65c4ff,#79f0e2);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:18px;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{font-size:12px!important;margin-top:15px}
+.server-card{padding:25px;border:1px solid #2a4967;border-radius:23px;background:linear-gradient(145deg,#112942,#0a1728);box-shadow:0 25px 80px #0006;position:relative;overflow:hidden}.server-card:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#248dff20;filter:blur(35px);right:-70px;top:-80px}.server-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}.online{color:#7df3ac;font-weight:750}.server-illustration{margin:25px 0;display:grid;gap:10px}.rack{height:54px;border:1px solid #294965;background:#0b1c2d;border-radius:11px;display:flex;align-items:center;padding:0 16px;gap:12px}.rack-icon{width:27px;height:27px;border-radius:7px;background:#143a59;display:grid;place-items:center;color:#7acbff}.rack-lines{flex:1}.rack-lines i{display:block;height:4px;border-radius:5px;background:#24415b;margin:5px 0;width:75%}.rack-lines i:last-child{width:45%}.lights{display:flex;gap:5px}.lights b{width:6px;height:6px;background:#4ade80;border-radius:50%}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#0b1a2a;border:1px solid #1c344b;border-radius:12px;padding:12px}.stat strong{display:block;font-size:18px}.stat span{font-size:11px;color:var(--muted)}
+section{padding:58px 0}.section-head{text-align:center;margin:0 auto 32px;max-width:650px}.section-head h2{font-size:34px;letter-spacing:-1px;margin:0 0 9px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature,.plan,.panel{background:linear-gradient(150deg,#10243a,#0b1929);border:1px solid var(--line);border-radius:18px;padding:22px}.feature-icon{width:42px;height:42px;border-radius:12px;background:#12395a;color:#70c8ff;display:grid;place-items:center;font-size:20px;margin-bottom:13px}.feature h3,.plan h3{margin:0 0 7px}.feature p,.plan p{margin:0;color:var(--muted);font-size:14px}.plan{position:relative}.plan .tag{font-size:11px;color:#8bd5ff;background:#123b59;border-radius:20px;padding:4px 9px;display:inline-block;margin-bottom:12px}.price{font-size:32px;font-weight:850;margin:15px 0 4px}.price small{font-size:13px;color:var(--muted);font-weight:500}.specs{list-style:none;padding:0;margin:18px 0;color:#c5d5e7;font-size:14px}.specs li{padding:7px 0;border-bottom:1px solid #ffffff0c}.specs li:before{content:"✓";color:var(--green);margin-right:9px;font-weight:900}.plan .btn{width:100%}.notice{border:1px solid #31516b;background:#0d2236;padding:17px 19px;border-radius:14px;color:#c4d7e9;font-size:13px;margin-top:22px}
+.apply{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}.apply-copy h2{font-size:34px;line-height:1.15;margin:0 0 12px}.apply-copy p{color:var(--muted)}form{display:grid;gap:13px}.field{display:grid;gap:6px}.field label{font-size:13px;color:#bfd0e2;font-weight:700}.field input,.field select,.field textarea{width:100%;border:1px solid #29445f;background:#081727;color:white;border-radius:10px;padding:12px 13px;font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}.field textarea{min-height:90px;resize:vertical}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.msg{display:none;padding:12px;border-radius:10px;background:#123b2b;border:1px solid #286747;color:#9cf2bd;font-size:13px}.admin{margin-top:22px}.admin summary{cursor:pointer;color:#9bb0c8;font-size:13px}.admin-box{margin-top:12px;padding:16px;border:1px solid var(--line);border-radius:12px;background:#091827}.admin-box input{width:100%;padding:10px;border-radius:8px;background:#06111e;color:white;border:1px solid var(--line);margin:6px 0}.applications{font-size:13px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+footer{border-top:1px solid #ffffff12;padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px;gap:30px}.grid{grid-template-columns:1fr}.apply{grid-template-columns:1fr}.navlinks{display:none}.section-head h2{font-size:29px}}
+@media(max-width:480px){.form-row{grid-template-columns:1fr}.hero{padding-bottom:35px}h1{letter-spacing:-1.6px}.stats{gap:6px}.stat{padding:9px}.stat strong{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><rect x="4" y="3" width="16" height="6" rx="1.5"/><rect x="4" y="15" width="16" height="6" rx="1.5"/><path d="M8 6h.01M8 18h.01M12 6h5M12 18h5"/></svg></span> ÜCRETSİZ VDS</a>
+<div class="navlinks"><a href="#ozellikler">Özellikler</a><a href="#paketler">Paketler</a><a href="#basvuru">Başvuru</a></div>
+<a class="navbtn" href="#basvuru">Ücretsiz Başvur</a>
+</nav></div></header>
+<main>
+<div class="wrap hero">
+<div><span class="eyebrow"><span class="dot"></span> Ücretsiz sunucu başvuru platformu</span>
+<h1>Projelerin için<br><span class="grad">güçlü sunucular.</span></h1>
+<p>Botlarını, web projelerini ve denemelerini barındırmak için ücretsiz VDS başvurusu yap. Başvurular yönetici tarafından değerlendirilir.</p>
+<div class="actions"><a class="btn" href="#basvuru">Hemen Başvur <span aria-hidden="true">→</span></a><a class="btn secondary" href="#paketler">Paketleri İncele</a></div>
+<p class="hero-note">* Ücretsiz kaynaklar sınırlıdır. Başvuru, gerçek sunucu tahsisi garantisi değildir.</p></div>
+<div class="server-card"><div class="server-top"><span>SERVER STATUS</span><span class="online">● Sistem tasarımı</span></div>
+<div class="server-illustration">
+<div class="rack"><span class="rack-icon">▤</span><div class="rack-lines"><i></i><i></i></div><div class="lights"><b></b><b></b><b></b></div></div>
+<div class="rack"><span class="rack-icon">▤</span><div class="rack-lines"><i></i><i></i></div><div class="lights"><b></b><b></b><b></b></div></div>
+<div class="rack"><span class="rack-icon">▤</span><div class="rack-lines"><i></i><i></i></div><div class="lights"><b></b><b></b><b></b></div></div>
+</div><div class="stats"><div class="stat"><strong>7/24</strong><span>Başvuru erişimi</span></div><div class="stat"><strong>Ücretsiz</strong><span>Başvuru ücreti</span></div><div class="stat"><strong>Kolay</strong><span>Talep formu</span></div></div></div>
+</div>
+<section id="ozellikler"><div class="wrap"><div class="section-head"><h2>Neden Ücretsiz VDS?</h2><p>Projeni başlatmak için sade, anlaşılır ve erişilebilir bir başvuru deneyimi.</p></div>
+<div class="grid">
+<div class="feature"><div class="feature-icon">⚡</div><h3>Hızlı başvuru</h3><p>İhtiyacını seç, bilgilerini gönder ve başvurunun değerlendirilmesini bekle.</p></div>
+<div class="feature"><div class="feature-icon">🛡️</div><h3>Kontrollü tahsis</h3><p>Kaynaklar uygunluk ve kullanım amacına göre yönetici tarafından değerlendirilir.</p></div>
+<div class="feature"><div class="feature-icon">🖥️</div><h3>Projene uygun</h3><p>Bot, web sitesi veya test ortamı gibi kullanım amacını başvurunda belirt.</p></div>
+</div></div></section>
+<section id="paketler"><div class="wrap"><div class="section-head"><h2>Başvuru profilleri</h2><p>İhtiyacına yakın profili seç. Bunlar örnek taleplerdir; gerçek donanım garantisi değildir.</p></div>
+<div class="grid">
+<div class="plan"><span class="tag">BAŞLANGIÇ</span><h3>Mini VDS</h3><p>Hafif botlar ve küçük testler için</p><div class="price">0 TL <small>/ başvuru</small></div><ul class="specs"><li>1 vCPU talebi</li><li>1 GB RAM talebi</li><li>20 GB SSD talebi</li><li>Linux kullanım amacı</li></ul><a class="btn secondary" href="#basvuru" data-plan="Mini VDS">Bu profili seç</a></div>
+<div class="plan"><span class="tag">POPÜLER TALEP</span><h3>Standart VDS</h3><p>Birden fazla küçük servis için</p><div class="price">0 TL <small>/ başvuru</small></div><ul class="specs"><li>2 vCPU talebi</li><li>2 GB RAM talebi</li><li>40 GB SSD talebi</li><li>Linux kullanım amacı</li></ul><a class="btn" href="#basvuru" data-plan="Standart VDS">Bu profili seç</a></div>
+<div class="plan"><span class="tag">GELİŞMİŞ</span><h3>Pro VDS</h3><p>Daha yoğun test ve uygulamalar için</p><div class="price">0 TL <small>/ başvuru</small></div><ul class="specs"><li>4 vCPU talebi</li><li>4 GB RAM talebi</li><li>80 GB SSD talebi</li><li>Kaynak uygunluğuna bağlı</li></ul><a class="btn secondary" href="#basvuru" data-plan="Pro VDS">Bu profili seç</a></div>
+</div><div class="notice">Önemli: Bu site şu an bir ön yüz demosudur. Gerçek VDS oluşturmaz, sunucu sağlamaz veya otomatik sipariş gerçekleştirmez. Gerçek tahsis için bir sunucu sağlayıcısı, backend, güvenli yönetici girişi ve otomasyon entegrasyonu kurulmalıdır.</div></div></section>
+<section id="basvuru"><div class="wrap apply">
+<div class="apply-copy"><span class="eyebrow">ÜCRETSİZ BAŞVURU</span><h2>Sunucu talebini<br><span class="grad">bize ilet.</span></h2><p>Formu doldurarak talebini oluştur. Bu demo sürümünde başvurular yalnızca bu tarayıcıda saklanır.</p><p style="font-size:13px">Gerçek kullanıcı verisi toplamak veya başvuru göndermek için sunucu tarafı sistem eklenmelidir.</p></div>
+<div class="panel"><form id="applyForm">
+<div class="form-row"><div class="field"><label for="name">Adın</label><input id="name" required maxlength="60" placeholder="Adın"></div><div class="field"><label for="telegram">Telegram kullanıcı adın</label><input id="telegram" required maxlength="50" placeholder="@kullanici"></div></div>
+<div class="field"><label for="email">E-posta (isteğe bağlı)</label><input id="email" type="email" maxlength="100" placeholder="ornek@mail.com"></div>
+<div class="field"><label for="plan">İstediğin profil</label><select id="plan"><option>Mini VDS</option><option selected>Standart VDS</option><option>Pro VDS</option></select></div>
+<div class="field"><label for="purpose">Ne için kullanacaksın?</label><textarea id="purpose" required maxlength="500" placeholder="Örn. Telegram botlarımı çalıştırmak için..."></textarea></div>
+<button class="btn" type="submit">Başvuruyu Kaydet →</button><div class="msg" id="success" role="status">Başvuru bu tarayıcıya kaydedildi. Bu işlem gerçek sunucu tahsisi veya internet üzerinden gönderim yapmaz.</div>
+</form>
+<details class="admin"><summary>Demo yönetici alanı</summary><div class="admin-box"><p style="margin-top:0;color:#b9cde0;font-size:13px">Bu alan yalnızca bu cihazdaki demo kayıtlarını gösterir; güvenli admin paneli değildir.</p><button class="btn secondary" type="button" id="showApps">Kayıtlı başvuruları göster</button><button class="btn secondary" type="button" id="clearApps" style="margin-left:7px">Kayıtları temizle</button><div class="applications" id="apps"></div></div></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ÜCRETSİZ VDS. Tüm hakları saklıdır.</span><span>Ücretsiz başvuru • Şeffaf bilgilendirme</span></div></footer>
+<script>
+const form=document.getElementById('applyForm'), success=document.getElementById('success');
+form.addEventListener('submit',e=>{e.preventDefault();const item={name:document.getElementById('name').value.trim(),telegram:document.getElementById('telegram').value.trim(),email:document.getElementById('email').value.trim(),plan:document.getElementById('plan').value,purpose:document.getElementById('purpose').value.trim(),date:new Date().toLocaleString('tr-TR')};if(!item.name||!item.telegram||!item.purpose)return;let list=[];try{list=JSON.parse(localStorage.getItem('uvds_demo_apps')||'[]')}catch{}list.push(item);localStorage.setItem('uvds_demo_apps',JSON.stringify(list));form.reset();success.style.display='block';setTimeout(()=>success.style.display='none',9000)});
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('plan').value=a.dataset.plan}));
+document.getElementById('showApps').addEventListener('click',()=>{let list=[];try{list=JSON.parse(localStorage.getItem('uvds_demo_apps')||'[]')}catch{};document.getElementById('apps').textContent=list.length?list.map((x,i)=>`${i+1}. ${x.name} (${x.telegram})\n${x.plan} • ${x.date}\n${x.purpose}`).join('\n\n'):'Henüz kayıtlı başvuru yok.'});
+document.getElementById('clearApps').addEventListener('click',()=>{if(confirm('Bu cihazdaki demo başvuruları silinsin mi?')){localStorage.removeItem('uvds_demo_apps');document.getElementById('apps').textContent='Kayıtlar temizlendi.'}});
+</script>
+</body></html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152f">
+<meta name="description" content="Dünya TV - ücretsiz ve herkese açık canlı yayın rehberi">
+<title>DÜNYA TV</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><img src="logo.svg" alt=""><span>DÜNYA <b>TV</b><small>CANLI YAYIN DÜNYASI</small></span></a>
+  <div class="top-actions"><span class="live-dot"></span><span>CANLI TV</span><button id="installBtn" hidden>Uygulamayı yükle</button></div>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">DÜNYA'NIN EKRANI</p><h1>Tek ekranda <em>dünya.</em></h1><p class="sub">Açık yayın rehberindeki kanalları keşfet, canlı izlemeyi dene.</p></div>
+    <div class="globe">🌍</div>
+  </section>
+  <section class="player-layout">
+    <div class="player-card">
+      <div class="player-head"><div><span class="live-pill">● CANLI</span><strong id="playingTitle">Bir kanal seç</strong></div><span id="quality">DÜNYA TV</span></div>
+      <video id="video" controls playsinline></video>
+      <div id="playerMessage" class="player-message">İzlemek için aşağıdaki listeden bir kanal seç.</div>
+    </div>
+    <aside class="now-card"><span class="eyebrow">ŞİMDİ İZLİYORSUN</span><h2 id="nowTitle">Dünya TV</h2><p id="nowMeta">Otomatik kanal rehberi</p><div class="now-rule"></div><p class="small">Bazı yayınlar ülke kısıtlaması, yayıncı ayarları veya bağlantı sorunları nedeniyle açılmayabilir.</p></aside>
+  </section>
+  <section class="channels-section">
+    <div class="section-title"><div><p class="eyebrow">KEŞFET</p><h2>Kanallar</h2></div><button class="refresh" id="refreshBtn">↻ Listeyi yenile</button></div>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Kanal ara…">
+      <select id="country"><option value="">Tüm ülkeler</option></select>
+      <select id="category"><option value="">Tüm kategoriler</option></select>
+    </div>
+    <p id="status" class="status">Kanal listesi yükleniyor…</p>
+    <div id="channels" class="channels-grid"></div>
+    <button id="moreBtn" class="more" hidden>Daha fazla kanal göster</button>
+  </section>
+  <section class="about">
+    <h2>Yayın rehberi hakkında</h2>
+    <p>Kanal ve yayın bilgileri, herkese açık topluluk IPTV dizininden otomatik alınır. Kaynakta bulunması, her yayının her ülkede çalışacağı veya yeniden yayınlama hakkı verdiği anlamına gelmez. Dünya TV yayınları barındırmaz; oynatıcı, kaynağın yayın adresini açmayı dener.</p>
+    <p class="source">Veri kaynağı: <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a> · <a href="https://github.com/iptv-org/api" target="_blank" rel="noopener">API belgeleri</a></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> DÜNYA TV <span>· Bağımsız yayın rehberi</span></footer>
+<script src="app.js"></script>
+</body></html>
